@@ -375,7 +375,7 @@
                 <!-- Language Toggle -->
                 <div class="lang-toggle">
                     <button class="lang-btn active" onclick="setLanguage('en')">English</button>
-                    <button class="lang-btn" onclick="setLanguage('hi')">?????</button>
+                    <button class="lang-btn" onclick="setLanguage('hi')">हिंदी</button>
                 </div>
 
 
@@ -383,11 +383,11 @@
                     <p class="text-slate-600 mb-4 font-bold" id="pick-avatar-text">Pick your Avatar!</p>
                     <div class="flex gap-4 justify-center">
                         <div class="char-select p-4 flex flex-col items-center" onclick="selectChar('chintu')">
-                            <div class="text-5xl mb-2">??</div>
+                            <div class="text-5xl mb-2">👦</div>
                             <span class="font-bold text-slate-700" id="char-name-1">Chintu</span>
                         </div>
                         <div class="char-select p-4 flex flex-col items-center" onclick="selectChar('pinky')">
-                            <div class="text-5xl mb-2">??</div>
+                            <div class="text-5xl mb-2">👧</div>
                             <span class="font-bold text-slate-700" id="char-name-2">Pinky</span>
                         </div>
                     </div>
@@ -400,16 +400,16 @@
                     <!-- Standard Classes -->
                     <div class="grid grid-cols-2 gap-3">
                         <button onclick="startGame('junior')" class="btn-primary py-4 rounded-xl text-lg font-bold flex flex-col items-center justify-center">
-                            <span>??</span> <span id="btn-junior">Class 1-3</span>
+                            <span>🌱</span> <span id="btn-junior">Class 1-3</span>
                         </button>
                         <button onclick="startGame('senior')" class="btn-primary py-4 rounded-xl text-lg font-bold flex flex-col items-center justify-center">
-                            <span>??</span> <span id="btn-senior">Class 4-6</span>
+                            <span>🚀</span> <span id="btn-senior">Class 4-6</span>
                         </button>
                     </div>
                    
                     <!-- AI QUIZ (General) -->
                     <button onclick="startGame('ai')" class="w-full btn-ai mt-1 py-3 rounded-xl text-lg font-bold flex items-center justify-center gap-2 relative overflow-hidden group">
-                        <span class="relative z-10 flex items-center gap-2">?? <span id="btn-ai">AI Quiz Mode</span></span>
+                        <span class="relative z-10 flex items-center gap-2">🤖 <span id="btn-ai">AI Quiz Mode</span></span>
                         <div class="absolute inset-0 bg-white opacity-10 group-hover:opacity-20 transition-opacity"></div>
                     </button>
 
@@ -418,17 +418,17 @@
                     <div class="grid grid-cols-2 gap-3 mt-1">
                         <!-- Time Travel -->
                         <button onclick="startGame('timeTravel')" class="btn-time py-3 rounded-xl text-lg font-bold flex flex-col items-center justify-center">
-                            <span>?</span> <span id="btn-time">Time Travel</span>
+                            <span>⏳</span> <span id="btn-time">Time Travel</span>
                         </button>
                         <!-- Riddles -->
                         <button onclick="startGame('riddle')" class="btn-mode py-3 rounded-xl text-lg font-bold flex flex-col items-center justify-center">
-                            <span>??????</span> <span id="btn-riddle">Who Am I?</span>
+                            <span>🕵️‍♀️</span> <span id="btn-riddle">Who Am I?</span>
                         </button>
                     </div>
                    
                     <!-- ASK GYANU BUTTON -->
                     <button onclick="openAskModal()" class="w-full bg-teal-500 text-white border-b-[6px] border-teal-700 hover:bg-teal-600 active:translate-y-1 active:border-b-0 py-3 rounded-xl font-bold flex items-center justify-center gap-2 transition-all mt-2">
-                         <span>?</span> <span id="btn-ask-gyanu">Ask Gyanu Anything!</span>
+                         <span>✨</span> <span id="btn-ask-gyanu">Ask Gyanu Anything!</span>
                     </button>
                    
                     <p class="text-xs text-center text-slate-400" id="ai-desc">Powered by Gemini AI</p>
@@ -448,7 +448,7 @@
                         </div>
                         <div class="battery-container">
                             <div id="battery-bar" class="battery-fill"></div>
-                            <div class="battery-bolt">?</div>
+                            <div class="battery-bolt">⚡</div>
                         </div>
                     </div>
                    
@@ -502,7 +502,7 @@
                
                 <!-- EXPLAIN BUTTON -->
                 <button id="btn-explain" onclick="fetchExplanation()" class="hidden w-full bg-yellow-400 text-yellow-900 border-b-4 border-yellow-600 py-2 rounded-lg font-bold animate-pop flex items-center justify-center gap-2">
-                    ? <span id="txt-explain">Tell Me More!</span>
+                    ✨ <span id="txt-explain">Tell Me More!</span>
                 </button>
                 <div id="explanation-box" class="hidden mt-3 p-3 bg-yellow-50 border border-yellow-200 rounded-lg text-sm text-slate-700 font-medium">
                     <!-- AI Content goes here -->
@@ -519,20 +519,20 @@
 
             <!-- SCENE 3: WIN SCREEN -->
             <div id="win-screen" class="hidden text-center py-6 relative z-10">
-                <div class="text-6xl mb-4 animate-bounce">??</div>
+                <div class="text-6xl mb-4 animate-bounce">🏆</div>
                 <h2 class="text-3xl font-black text-green-600 mb-2" id="win-title">YOU DID IT!</h2>
                 <p class="text-slate-600 mb-6 font-semibold" id="win-subtitle">Gyanu Bot is fully charged!</p>
                
                 <div class="bg-yellow-50 p-6 rounded-xl border-2 border-yellow-200 mb-6 shadow-sm">
                     <p class="text-sm uppercase text-yellow-600 font-bold mb-2" id="cert-title">Certificate of Brain Power</p>
-                    <div class="text-4xl mb-2" id="winner-avatar">??</div>
+                    <div class="text-4xl mb-2" id="winner-avatar">👦</div>
                     <p class="text-xl font-bold text-slate-800" id="winner-name">Chintu</p>
                     <p class="text-sm text-slate-500" id="cert-tag">Certified Desh Bhakt</p>
                 </div>
 
 
                 <button onclick="location.reload()" class="w-full btn-primary py-3 rounded-xl font-bold">
-                    <span id="play-again-btn">Play Again ??</span>
+                    <span id="play-again-btn">Play Again 🔄</span>
                 </button>
             </div>
 
@@ -542,10 +542,10 @@
         <!-- ASK MODAL -->
         <div id="ask-modal" class="fixed inset-0 modal-overlay hidden z-50 flex items-center justify-center p-4">
             <div class="bg-white w-full max-w-sm rounded-2xl p-4 shadow-2xl relative animate-pop">
-                <button onclick="closeAskModal()" class="absolute top-2 right-2 text-slate-400 hover:text-slate-600 font-bold px-2">?</button>
+                <button onclick="closeAskModal()" class="absolute top-2 right-2 text-slate-400 hover:text-slate-600 font-bold px-2">✕</button>
                
                 <div class="flex items-center gap-3 mb-4">
-                    <div class="bg-slate-200 p-2 rounded-full text-2xl">??</div>
+                    <div class="bg-slate-200 p-2 rounded-full text-2xl">🤖</div>
                     <div>
                         <h3 class="font-bold text-slate-800">Ask Gyanu Bot</h3>
                         <p class="text-xs text-slate-500">I know everything about India!</p>
@@ -554,19 +554,19 @@
                
                 <div id="chat-history" class="h-40 overflow-y-auto mb-4 bg-slate-50 rounded-lg p-3 text-sm space-y-2">
                     <div class="bg-blue-100 text-blue-900 p-2 rounded-lg rounded-tl-none inline-block max-w-[85%]">
-                        Namaste! Ask me about festivals, heroes, or monuments! ????
+                        Namaste! Ask me about festivals, heroes, or monuments! 🇮🇳
                     </div>
                 </div>
                
                 <div class="flex gap-2">
                     <input type="text" id="ask-input" placeholder="Type here..." class="flex-1 border-2 border-slate-200 rounded-lg px-3 py-2 text-sm focus:border-blue-400 outline-none">
-                    <button onclick="submitAskQuery()" class="bg-blue-500 text-white rounded-lg px-4 font-bold text-sm">?</button>
+                    <button onclick="submitAskQuery()" class="bg-blue-500 text-white rounded-lg px-4 font-bold text-sm">➤</button>
                 </div>
             </div>
         </div>
 
 
-        <p class="text-center text-slate-400 text-xs mt-6 font-semibold">� Apna Toon Blog � Knowledge is Power</p>
+        <p class="text-center text-slate-400 text-xs mt-6 font-semibold">© Apna Toon Blog • Knowledge is Power</p>
     </div>
 
 
@@ -652,7 +652,7 @@
                 winSubtitle: "Gyanu Bot is fully charged!",
                 certTitle: "Certificate of Brain Power",
                 certTag: "Certified Desh Bhakt",
-                playAgain: "Play Again ??",
+                playAgain: "Play Again 🔄",
                 correctMsg: "Correct! ",
                 wrongMsg: "Oops! Try again!",
                 alertChar: "Please select a character first!",
@@ -661,35 +661,35 @@
                 thinking: "Thinking..."
             },
             hi: {
-                mainTitle: "?????? ??? ?? <br><span class='text-blue-500 text-4xl'>????? ??????</span>",
-                pickAvatar: "???? ????? ?????!",
-                char1: "?????",
-                char2: "?????",
-                selectClass: "???? ??????? ?????:",
-                btnJunior: "????? 1-3",
-                btnSenior: "????? 4-6",
-                btnAi: "??? ????? ???",
-                btnTime: "??? ??????",
-                btnRiddle: "??? ??? ????",
-                btnAsk: "?????? ?? ??? ?? ?????!",
-                aiDesc: "?????? ??? ?????? ???????",
-                power: "????? (Power)",
-                levelJunior: "?????? ??????????",
-                levelSenior: "?????? ?????",
-                levelAi: "??? ??????",
-                levelTime: "??? ??????",
-                levelRiddle: "????? ??????",
-                winTitle: "???? ?? ????!",
-                winSubtitle: "?????? ??? ???? ????? ?? ???!",
-                certTitle: "?????????? ?????? ????",
-                certTag: "????? ???????",
-                playAgain: "??? ?? ????? ??",
-                correctMsg: "??? ????! ",
-                wrongMsg: "??! ??? ????? ???!",
-                alertChar: "????? ???? ?? ????? ?????!",
-                praises: ["?????!", "??????!", "???????!", "???????!", "??????!"],
-                txtExplain: "?? ??????!",
-                thinking: "??? ??? ???..."
+                mainTitle: "ज्ञानू बॉट का <br><span class='text-blue-500 text-4xl'>ब्रेन बूस्टर</span>",
+                pickAvatar: "अपना अवतार चुनें!",
+                char1: "चिंटू",
+                char2: "पिंकी",
+                selectClass: "अपना एडवेंचर चुनें:",
+                btnJunior: "कक्षा 1-3",
+                btnSenior: "कक्षा 4-6",
+                btnAi: "एआई क्विज मोड",
+                btnTime: "समय यात्रा",
+                btnRiddle: "मैं कौन हूँ?",
+                btnAsk: "ज्ञानू से कुछ भी पूछें!",
+                aiDesc: "जेमिनी एआई द्वारा संचालित",
+                power: "ऊर्जा (Power)",
+                levelJunior: "जूनियर एक्सप्लोरर",
+                levelSenior: "सीनियर जासूस",
+                levelAi: "एआई चुनौती",
+                levelTime: "समय यात्री",
+                levelRiddle: "पहेली मास्टर",
+                winTitle: "कमाल कर दिया!",
+                winSubtitle: "ज्ञानू बॉट पूरा चार्ज हो गया!",
+                certTitle: "बुद्धिमानी प्रमाण पत्र",
+                certTag: "सच्चे देशभक्त",
+                playAgain: "फिर से खेलें 🔄",
+                correctMsg: "सही जवाब! ",
+                wrongMsg: "ओह! फिर कोशिश करो!",
+                alertChar: "कृपया पहले एक अवतार चुनें!",
+                praises: ["शाबाश!", "बढ़िया!", "होशियार!", "देशभक्त!", "अद्भुत!"],
+                txtExplain: "और बताइये!",
+                thinking: "सोच रहा हूँ..."
             }
         };
 
@@ -697,18 +697,18 @@
         // --- STATIC DATA ---
         const staticQuestions = {
             junior: [
-                { q: "The Golden Temple feeds 1 Lakh people daily! How much do visitors pay for food?", q_hi: "?????? ????? ??? ???? 1 ??? ??? ???? ???? ???! ???? ???? ?? ??? ????? ???? ???? ????", options: ["?100", "?0 (It's Free!)", "?500"], options_hi: ["?100", "?0 (??????? ?????!)", "?500"], correct: 1, fact: "Langars are always free for everyone!", fact_hi: "???? ??? ?? ??? ????? ????? ???? ??!" },
-                { q: "Babu Veer Kunwar Singh fought for freedom. He was 80 years old. Is that...", q_hi: "???? ??? ????? ???? 80 ??? ?? ???? ??? ???? ??? ???? 80 ???...", options: ["Young like a student?", "Old like a grandpa?", "A baby?"], options_hi: ["?? ????? ?? ??? ?????", "?????? ?? ??? ??????", "?? ????? ?????"], correct: 1, fact: "He was a warrior even at 80!", fact_hi: "?? 80 ?? ???? ??? ?? ?????? ??!" },
-                { q: "The Brihadeeswarar Temple has a HUGE stone on top. How did they lift it?", q_hi: "????????? ????? ?? ??? ?? ???? ???? ????? ??? ???????? ??? ??? ???? ?????????", options: ["A Helicopter", "Superman", "Elephant Ramp"], options_hi: ["?????????? ??", "??????? ??", "???? ???? (????) ??"], correct: 2, fact: "They built a 6km long ramp for elephants to pull it!", fact_hi: "???????? ??????? ?? ??? 6 ???? ???? ???? ???? ??!" },
-                { q: "What color is the top band of the Indian Flag?", q_hi: "?????? ???? ?? ???? ??? ???? ????? ??? ??? ?? ???? ???", options: ["Green", "White", "Saffron"], options_hi: ["???", "????", "???????"], correct: 2, fact: "Saffron stands for strength and courage.", fact_hi: "??????? ??? ????? ?? ???? ?? ?????? ???" },
-                { q: "If you have 2 Laddoos and share 1, how many are left?", q_hi: "??? ???? ??? 2 ????? ??? ?? ???? 1 ???? ????, ?? ????? ????", options: ["Zero", "One", "Two"], options_hi: ["?????", "??", "??"], correct: 1, fact: "Sharing is caring!", fact_hi: "?????? ?? ??????? ????? ???!" }
+                { q: "The Golden Temple feeds 1 Lakh people daily! How much do visitors pay for food?", q_hi: "स्वर्ण मंदिर में रोज़ 1 लाख लोग खाना खाते हैं! वहां खाने के लिए कितने पैसे लगते हैं?", options: ["₹100", "₹0 (It's Free!)", "₹500"], options_hi: ["₹100", "₹0 (बिल्कुल मुफ्त!)", "₹500"], correct: 1, fact: "Langars are always free for everyone!", fact_hi: "लंगर सभी के लिए हमेशा मुफ्त होता है!" },
+                { q: "Babu Veer Kunwar Singh fought for freedom. He was 80 years old. Is that...", q_hi: "बाबू वीर कुंवर सिंह 80 साल की उम्र में लड़े थे। क्या 80 साल...", options: ["Young like a student?", "Old like a grandpa?", "A baby?"], options_hi: ["एक छात्र की तरह जवान?", "दादाजी की तरह बूढ़े?", "एक बच्चे जैसे?"], correct: 1, fact: "He was a warrior even at 80!", fact_hi: "वह 80 की उम्र में भी योद्धा थे!" },
+                { q: "The Brihadeeswarar Temple has a HUGE stone on top. How did they lift it?", q_hi: "बृहदेश्वर मंदिर के ऊपर एक बहुत भारी पत्थर है। उन्होंने इसे ऊपर कैसे पहुँचाया?", options: ["A Helicopter", "Superman", "Elephant Ramp"], options_hi: ["हेलीकाप्टर से", "सुपरमैन ने", "हाथी रैंप (ढलान) से"], correct: 2, fact: "They built a 6km long ramp for elephants to pull it!", fact_hi: "उन्होंने हाथियों के लिए 6 किमी लंबी ढलान बनाई थी!" },
+                { q: "What color is the top band of the Indian Flag?", q_hi: "भारतीय ध्वज की सबसे ऊपर वाली पट्टी किस रंग की होती है?", options: ["Green", "White", "Saffron"], options_hi: ["हरा", "सफेद", "केसरिया"], correct: 2, fact: "Saffron stands for strength and courage.", fact_hi: "केसरिया रंग शक्ति और साहस का प्रतीक है।" },
+                { q: "If you have 2 Laddoos and share 1, how many are left?", q_hi: "अगर आपके पास 2 लड्डू हैं और आपने 1 बांट दिया, तो कितने बचे?", options: ["Zero", "One", "Two"], options_hi: ["शून्य", "एक", "दो"], correct: 1, fact: "Sharing is caring!", fact_hi: "बांटने से खुशियां बढ़ती हैं!" }
             ],
             senior: [
-                { q: "Rani Chennamma fought in 1824. The 1857 revolt was later. How many years before 1857 did she fight?", q_hi: "???? ??????? 1824 ??? ???? ???? 1857 ?? ??????? ??? ??? ???? ?? 1857 ?? ????? ??? ???? ???? ????", options: ["10 Years", "33 Years", "50 Years"], options_hi: ["10 ???", "33 ???", "50 ???"], correct: 1, fact: "1857 - 1824 = 33 Years. She was early!", fact_hi: "1857 - 1824 = 33 ???? ?? ???? ???? ???? ???!" },
-                { q: "Tilka Manjhi fought injustice with a bow. If you see bullying, what is the BRAVE choice?", q_hi: "????? ????? ?? ?????? ?? ????? ????? ????? ??? ?? ???? ?? ??? ???? ?????, ?? ??????? ???? ???", options: ["Ignore it", "Join in", "Stop it / Call help"], options_hi: ["?????? ????", "???? ????? ????", "????? / ??? ??????"], correct: 2, fact: "True heroes stand up for others.", fact_hi: "????? ???? ?????? ?? ??? ???? ???? ????" },
-                { q: "The Kailasa Temple was carved from ONE mountain top-to-bottom. If they made a mistake...", q_hi: "????? ????? ?? ?? ?? ????? ?? ??? ?? ???? ????? ????? ??? ??? ??? ???? ???? ?? ???? ??...", options: ["Use an eraser", "Use glue", "No fixing it!"], options_hi: ["???? ?? ??????", "???? ?????", "??? ??? ???? ?? ???? ??!"], correct: 2, fact: "It is monolithic rock. No errors allowed!", fact_hi: "?? ?? ???? ????? ??? ???? ?? ??? ??????? ???? ??!" },
-                { q: "Which Indian scientist proved plants have life?", q_hi: "??? ?????? ????????? ?? ????? ???? ?? ????? ??? ?? ???? ???? ???", options: ["J.C. Bose", "C.V. Raman", "Aryabhatta"], options_hi: ["??.??. ???", "??.??. ???", "????????"], correct: 0, fact: "Jagadish Chandra Bose showed plants feel pain too.", fact_hi: "????? ????? ??? ?? ?????? ?? ???? ?? ???? ????? ???? ????" },
-                { q: "What is the perimeter of our Tricolor flag usually?", q_hi: "????? ?????? ???? ?? ?????? (Ratio) ????? ?? ???? ???? ???", options: ["3:2 Ratio", "Square", "Circle"], options_hi: ["3:2 ??????", "????? (Square)", "??? (Circle)"], correct: 0, fact: "The width to height ratio is always 3:2.", fact_hi: "?????? ?? ????? ?? ?????? ????? 3:2 ???? ???" }
+                { q: "Rani Chennamma fought in 1824. The 1857 revolt was later. How many years before 1857 did she fight?", q_hi: "रानी चेनम्मा 1824 में लड़ी थीं। 1857 की क्रांति बाद में हुई। वे 1857 से कितने साल पहले लड़ी थीं?", options: ["10 Years", "33 Years", "50 Years"], options_hi: ["10 साल", "33 साल", "50 साल"], correct: 1, fact: "1857 - 1824 = 33 Years. She was early!", fact_hi: "1857 - 1824 = 33 साल। वह बहुत पहले लड़ी थीं!" },
+                { q: "Tilka Manjhi fought injustice with a bow. If you see bullying, what is the BRAVE choice?", q_hi: "तिलका मांझी ने अन्याय के खिलाफ लड़ाई लड़ी। अगर आप किसी को तंग होते देखें, तो बहादुरी क्या है?", options: ["Ignore it", "Join in", "Stop it / Call help"], options_hi: ["अनदेखा करना", "उसमे शामिल होना", "रोकना / मदद मांगना"], correct: 2, fact: "True heroes stand up for others.", fact_hi: "सच्चे नायक दूसरों के लिए खड़े होते हैं।" },
+                { q: "The Kailasa Temple was carved from ONE mountain top-to-bottom. If they made a mistake...", q_hi: "कैलाश मंदिर को एक ही पहाड़ को ऊपर से नीचे काटकर बनाया गया था। अगर उनसे गलती हो जाती तो...", options: ["Use an eraser", "Use glue", "No fixing it!"], options_hi: ["रबड़ से मिटाते", "गोंद लगाते", "उसे ठीक नहीं कर सकते थे!"], correct: 2, fact: "It is monolithic rock. No errors allowed!", fact_hi: "यह एक अखंड पत्थर है। गलती की कोई गुंजाइश नहीं थी!" },
+                { q: "Which Indian scientist proved plants have life?", q_hi: "किस भारतीय वैज्ञानिक ने साबित किया कि पौधों में भी जीवन होता है?", options: ["J.C. Bose", "C.V. Raman", "Aryabhatta"], options_hi: ["जे.सी. बोस", "सी.वी. रमन", "आर्यभट्ट"], correct: 0, fact: "Jagadish Chandra Bose showed plants feel pain too.", fact_hi: "जगदीश चंद्र बोस ने दिखाया कि पौधे भी दर्द महसूस करते हैं।" },
+                { q: "What is the perimeter of our Tricolor flag usually?", q_hi: "हमारे तिरंगे झंडे का अनुपात (Ratio) आमतौर पर क्या होता है?", options: ["3:2 Ratio", "Square", "Circle"], options_hi: ["3:2 अनुपात", "चौकोर (Square)", "गोल (Circle)"], correct: 0, fact: "The width to height ratio is always 3:2.", fact_hi: "चौड़ाई और ऊंचाई का अनुपात हमेशा 3:2 होता है।" }
             ]
         };
 
@@ -950,7 +950,7 @@
         function resetExplainUI() {
              document.getElementById('btn-explain').classList.add('hidden');
              document.getElementById('btn-explain').disabled = false;
-             document.getElementById('btn-explain').innerHTML = `? <span id="txt-explain">${uiText[currentLang].txtExplain}</span>`;
+             document.getElementById('btn-explain').innerHTML = `✨ <span id="txt-explain">${uiText[currentLang].txtExplain}</span>`;
              document.getElementById('explanation-box').classList.add('hidden');
              document.getElementById('explanation-box').innerText = "";
         }
@@ -1074,7 +1074,7 @@
                 const bonus = streak > 2 ? 5 : 0;
                 battery += (20 + bonus);
                
-                spawnFloatingText("+20% ?");
+                spawnFloatingText("+20% ⚡");
                
                 if(battery > 100) battery = 100;
                
@@ -1205,7 +1205,7 @@
            
             const t = uiText[currentLang];
             document.getElementById('winner-name').innerText = playerChar === 'chintu' ? t.char1 : t.char2;
-            document.getElementById('winner-avatar').innerText = playerChar === 'chintu' ? "??" : "??";
+            document.getElementById('winner-avatar').innerText = playerChar === 'chintu' ? "👦" : "👧";
         }
        
         // --- CONFETTI LOGIC ---
@@ -1265,5 +1265,3 @@
     </script>
 </body>
 </html>
-
-
